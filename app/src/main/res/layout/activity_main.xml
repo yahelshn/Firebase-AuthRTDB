@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <TextView
+        android:id="@+id/welcome"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="60dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="30dp"
+        android:text="Welcome to my app" />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="60dp"
+        android:layout_width="296dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter your Email"/>
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="10dp"
+        android:layout_width="296dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter your Password"/>
+    <EditText
+        android:id="@+id/name"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="10dp"
+        android:layout_width="296dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter your Name"/>
+    <EditText
+        android:id="@+id/age"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="10dp"
+        android:layout_width="296dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter your Age"/>
+    <LinearLayout
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/login"
+            android:layout_width="wrap_content"
+            android:layout_height="63dp"
+            android:layout_marginLeft="70dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#FF0000"
+            android:hint="LOG IN" />
+
+        <Button
+            android:id="@+id/signup"
+            android:layout_width="wrap_content"
+            android:layout_height="63dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#FF0000"
+            android:hint="SIGN UP" />
+    </LinearLayout>
+</LinearLayout>

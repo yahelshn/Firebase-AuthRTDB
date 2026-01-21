@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "58893315948",
+    "project_id": "fir-start-a035d",
+    "storage_bucket": "fir-start-a035d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58893315948:android:ebded7db266d2dab654d49",
+        "android_client_info": {
+          "package_name": "sc.example.firebasestart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDwmbNDyXlKPf11nAfqcI24u6OOWD6WGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
